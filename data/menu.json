@@ -1,0 +1,868 @@
+{
+  "mostrarPrecios": true,
+  "moneda": "$",
+  "ultimaActualizacion": "2026-12",
+  "notasCarta": {
+    "es": [
+      "Servimos el café a 65 °C, temperatura ideal para realzar sabor, aroma y textura. Si lo preferís más caliente, avisanos.",
+      "Bebida vegetal y leche sin lactosa sin cargo.",
+      "Nuestra elaboración es 100 % propia y puede presentar contaminación cruzada. Los productos Sin TACC son elaborados por terceros certificados fuera del local."
+    ],
+    "en": [
+      "We serve coffee at 65 °C (149 °F), the ideal temperature to highlight flavor, aroma, and texture. If you prefer it hotter, just let us know.",
+      "Plant-based and lactose-free milk at no extra charge.",
+      "Our in-house kitchen is not gluten-free and may involve cross-contamination. Our gluten-free (Sin TACC) items are made off-site by certified third-party suppliers."
+    ]
+  },
+  "categorias": [
+    {
+      "id": "cafeteria",
+      "nombre_es": "Cafetería & Bebidas",
+      "nombre_en": "Coffee & Drinks",
+      "subcategorias": [
+        {
+          "titulo_es": "Clásicos de Especialidad",
+          "titulo_en": "Espresso-Based Classics",
+          "items": [
+            {
+              "nombre_es": "Espresso",
+              "nombre_en": "Espresso",
+              "desc_es": "1 shot de café intenso y concentrado.",
+              "desc_en": "Short and concentrated coffee shot.",
+              "precio": 4500
+            },
+            {
+              "nombre_es": "Doppio",
+              "nombre_en": "Doppio",
+              "desc_es": "2 shots de espresso.",
+              "desc_en": "Double espresso shot.",
+              "precio": 5500
+            },
+            {
+              "nombre_es": "Americano",
+              "nombre_en": "Long Black",
+              "desc_es": "2 shots de espresso + 180 ml de agua caliente.",
+              "desc_en": "Double espresso + 180 ml hot water.",
+              "precio": 5900
+            },
+            {
+              "nombre_es": "Cappuccino",
+              "nombre_en": "Cappuccino",
+              "desc_es": "1 shot de espresso + leche espumada.",
+              "desc_en": "Espresso shot + steamed milk + foam.",
+              "precio": 6200
+            },
+            {
+              "nombre_es": "Flat White",
+              "nombre_en": "Flat White",
+              "desc_es": "2 shots de espresso + leche con fina microespuma.",
+              "desc_en": "Double espresso topped with a thin layer of microfoam.",
+              "precio": 6800,
+              "destacado": true
+            },
+            {
+              "nombre_es": "Latte",
+              "nombre_en": "Latte",
+              "desc_es": "1 shot de espresso + leche emulsionada.",
+              "desc_en": "Espresso + steamed milk.",
+              "precio": 6900
+            },
+            {
+              "nombre_es": "Café con leche",
+              "nombre_en": "Café con leche",
+              "desc_es": "2 shots de espresso + leche emulsionada.",
+              "desc_en": "Double espresso + steamed milk.",
+              "precio": 7000
+            },
+            {
+              "nombre_es": "Extra Shot",
+              "nombre_en": "Extra Shot",
+              "desc_es": "Shot adicional de espresso para tu bebida.",
+              "desc_en": "Additional espresso shot for your drink.",
+              "precio": 1900
+            }
+          ]
+        },
+        {
+          "titulo_es": "Especiales de la Casa",
+          "titulo_en": "Signature Drinks",
+          "items": [
+            {
+              "nombre_es": "Café Cata",
+              "nombre_en": "Café Cata",
+              "desc_es": "1 shot de café + Nutella + praliné de avellanas + leche.",
+              "desc_en": "Espresso shot + Nutella + hazelnut praline + milk.",
+              "precio": 8900,
+              "destacado": true
+            },
+            {
+              "nombre_es": "Vainilla Latte",
+              "nombre_en": "Vanilla Latte",
+              "desc_es": "1 shot de café + almíbar de vainilla artesanal + leche.",
+              "desc_en": "Espresso shot + house-made vanilla syrup + milk.",
+              "precio": 7200
+            },
+            {
+              "nombre_es": "Caramel Latte",
+              "nombre_en": "Caramel Latte",
+              "desc_es": "1 shot de café + caramelo artesanal + leche.",
+              "desc_en": "Espresso shot + house-made caramel syrup + milk.",
+              "precio": 7500
+            },
+            {
+              "nombre_es": "Mocca",
+              "nombre_en": "Mocca",
+              "desc_es": "1 shot de café + chocolate belga + leche.",
+              "desc_en": "Espresso shot + Belgian chocolate + milk.",
+              "precio": 7900
+            },
+            {
+              "nombre_es": "Especial de temporada",
+              "nombre_en": "Seasonal Special Coffee",
+              "desc_es": "Consultá con el barista el sabor de temporada.",
+              "desc_en": "Ask the barista for our current seasonal flavor.",
+              "precio": 8900,
+              "rotativo": true
+            }
+          ]
+        },
+        {
+          "titulo_es": "Café Frío",
+          "titulo_en": "Iced Coffee",
+          "items": [
+            {
+              "nombre_es": "Espresso Tonic",
+              "nombre_en": "Espresso Tonic",
+              "desc_es": "Espresso de especialidad sobre agua tónica y hielo.",
+              "desc_en": "Specialty espresso poured over tonic water and ice.",
+              "precio": 8900
+            },
+            {
+              "nombre_es": "Cold Brew 330 ml",
+              "nombre_en": "Cold Brew 330 ml",
+              "desc_es": "Extracción en frío de especialidad en botella de 330 ml.",
+              "desc_en": "Specialty slow cold-brewed coffee, 330 ml.",
+              "precio": 8900
+            },
+            {
+              "nombre_es": "Especiales fríos",
+              "nombre_en": "Special Iced Drinks",
+              "desc_es": "Consultá con el barista las opciones disponibles.",
+              "desc_en": "Ask the barista for current seasonal options.",
+              "precio": 9200,
+              "rotativo": true
+            }
+          ]
+        },
+        {
+          "titulo_es": "Sin Café",
+          "titulo_en": "Non-Coffee Drinks",
+          "items": [
+            {
+              "nombre_es": "Matcha",
+              "nombre_en": "Matcha",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 7200
+            },
+            {
+              "nombre_es": "Submarino",
+              "nombre_en": "Submarino",
+              "desc_es": "Chocolate belga + leche caliente.",
+              "desc_en": "Hot milk with a melting Belgian chocolate bar.",
+              "precio": 6900
+            },
+            {
+              "nombre_es": "Té",
+              "nombre_en": "Tea",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 3900
+            },
+            {
+              "nombre_es": "Té con leche",
+              "nombre_en": "Tea with Milk",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 4200
+            }
+          ]
+        },
+        {
+          "titulo_es": "Bebidas Frías",
+          "titulo_en": "Cold Drinks",
+          "items": [
+            {
+              "nombre_es": "Licuado de fruta de estación",
+              "nombre_en": "Seasonal Fruit Smoothie",
+              "desc_es": "Consultar frutas de estación disponibles.",
+              "desc_en": "Ask for today's seasonal fruit selection.",
+              "precio": 7900,
+              "rotativo": true
+            },
+            {
+              "nombre_es": "Licuado de Proteína & Frutos Rojos",
+              "nombre_en": "Red Berries & Protein Smoothie",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 11900
+            },
+            {
+              "nombre_es": "Limonada Cata (Hibiscus & Limón)",
+              "nombre_en": "Cata's Lemonade (Hibiscus & Lemon)",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 5900
+            },
+            {
+              "nombre_es": "Jugo de Maracuyá",
+              "nombre_en": "Passion Fruit Juice",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 6100
+            },
+            {
+              "nombre_es": "Jugo de Naranja",
+              "nombre_en": "Orange Juice",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 5900
+            },
+            {
+              "nombre_es": "Agua con o sin gas",
+              "nombre_en": "Still or Sparkling Water",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 2900
+            },
+            {
+              "nombre_es": "Línea Pepsi 354 ml",
+              "nombre_en": "Pepsi Line 354 ml",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 3000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasteleria",
+      "nombre_es": "Pastelería",
+      "nombre_en": "Pastries & Sweets",
+      "subcategorias": [
+        {
+          "titulo_es": "Laminados",
+          "titulo_en": "Laminated Pastries",
+          "nota_es": "100 % manteca · 25 % harina integral · Elaboración 100 % artesanal.",
+          "nota_en": "100% butter · 25% wholemeal flour · 100% house-made from scratch.",
+          "items": [
+            {
+              "nombre_es": "Croissant",
+              "nombre_en": "Croissant",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 4200
+            },
+            {
+              "nombre_es": "Medialuna",
+              "nombre_en": "Medialuna",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 3700
+            },
+            {
+              "nombre_es": "Pain au chocolat",
+              "nombre_en": "Pain au chocolat",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 5300
+            },
+            {
+              "nombre_es": "Danesa",
+              "nombre_en": "Danish Pastry",
+              "desc_es": "Consultar variedad del día.",
+              "desc_en": "Ask for daily flavors.",
+              "precio": 5900,
+              "rotativo": true
+            }
+          ]
+        },
+        {
+          "titulo_es": "Croissants Rellenos",
+          "titulo_en": "Filled Croissants",
+          "items": [
+            {
+              "nombre_es": "Croissant relleno de crema pastelera",
+              "nombre_en": "Filled Croissant — Pastry Cream",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 6500
+            },
+            {
+              "nombre_es": "Croissant relleno de crema de avellanas",
+              "nombre_en": "Filled Croissant — Hazelnut Cream",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 7300
+            },
+            {
+              "nombre_es": "Croissant relleno de dulce de leche",
+              "nombre_en": "Filled Croissant — Dulce de Leche",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 6500
+            }
+          ]
+        },
+        {
+          "titulo_es": "Cookies",
+          "titulo_en": "Cookies",
+          "nota_es": "Pesan entre 50 g y 100 g.",
+          "nota_en": "Weight between 50 g and 100 g.",
+          "items": [
+            {
+              "nombre_es": "Pistacho & Frambuesa",
+              "nombre_en": "Pistachio & Raspberry",
+              "desc_es": "Masa de pistacho rellena con frambuesa, decorada con ganache de pistacho.",
+              "desc_en": "Pistachio dough filled with raspberry and pistachio ganache.",
+              "precio": 7300
+            },
+            {
+              "nombre_es": "Red Velvet",
+              "nombre_en": "Red Velvet",
+              "desc_es": "Masa de cacao y vainilla rellena con queso crema.",
+              "desc_en": "Cocoa & vanilla dough filled with cream cheese.",
+              "precio": 6900
+            },
+            {
+              "nombre_es": "Belga",
+              "nombre_en": "Belgian",
+              "desc_es": "Clásica con chips de chocolate belga.",
+              "desc_en": "Classic dough with Belgian chocolate chips.",
+              "precio": 4900
+            },
+            {
+              "nombre_es": "Choco & Sal",
+              "nombre_en": "Choco & Sea Salt",
+              "desc_es": "Masa de cacao con un toque de sal marina.",
+              "desc_en": "Cocoa dough with a touch of sea salt.",
+              "precio": 6900
+            },
+            {
+              "nombre_es": "Sin Azúcar (Keto)",
+              "nombre_en": "Sugar-Free (Keto)",
+              "desc_es": "Elaborada con harina de almendras.",
+              "desc_en": "Made with almond flour.",
+              "precio": 7200,
+              "tags": [
+                "sin-azucar",
+                "keto"
+              ]
+            },
+            {
+              "nombre_es": "Sin TACC",
+              "nombre_en": "Gluten-Free (Sin TACC)",
+              "desc_es": "Consultar variedad de sabores. Elaboración externa certificada.",
+              "desc_en": "Ask the barista for available flavors. Made off-site by certified supplier.",
+              "precio": 6900,
+              "tags": [
+                "sin-tacc"
+              ],
+              "rotativo": true
+            }
+          ]
+        },
+        {
+          "titulo_es": "Alfajores",
+          "titulo_en": "Alfajores",
+          "nota_es": "Bañados en chocolate belga · Pesan 100 g aprox.",
+          "nota_en": "Coated in Belgian chocolate · Approx. 100 g.",
+          "items": [
+            {
+              "nombre_es": "Pistacho & Frambuesa",
+              "nombre_en": "Pistachio & Raspberry",
+              "desc_es": "Tapas de pistacho rellenas con ganache de pistacho y centro de gel de frambuesa.",
+              "desc_en": "Pistachio shells filled with pistachio ganache and raspberry gel center.",
+              "precio": 7900
+            },
+            {
+              "nombre_es": "Sin Azúcar (Keto)",
+              "nombre_en": "Sugar-Free (Keto)",
+              "desc_es": "Consultar variedad de temporada.",
+              "desc_en": "Ask for the seasonal variety.",
+              "precio": 8200,
+              "tags": [
+                "sin-azucar",
+                "keto"
+              ],
+              "rotativo": true
+            },
+            {
+              "nombre_es": "Vegan",
+              "nombre_en": "Vegan",
+              "desc_es": "Consultar variedad de temporada.",
+              "desc_en": "Ask for the seasonal variety.",
+              "precio": 7900,
+              "tags": [
+                "vegano"
+              ],
+              "rotativo": true
+            },
+            {
+              "nombre_es": "Edición Especial",
+              "nombre_en": "Special Edition",
+              "desc_es": "Consultar variedad de temporada.",
+              "desc_en": "Ask for the seasonal variety.",
+              "precio": 7900,
+              "rotativo": true
+            }
+          ]
+        },
+        {
+          "titulo_es": "Sweet & Vitrina Semanal",
+          "titulo_en": "Cakes & Weekly Showcase",
+          "nota_es": "Sabores rotativos según temporada. Consultá en barra o mirá las historias de @catacafebakery.",
+          "nota_en": "Rotating seasonal flavors. Ask at the bar or check @catacafebakery Instagram Stories.",
+          "items": [
+            {
+              "nombre_es": "Porción de torta",
+              "nombre_en": "Slice of Cake",
+              "desc_es": "Consultar variedad de la semana.",
+              "desc_en": "Ask the barista for this week's selection.",
+              "precio": 12900,
+              "rotativo": true
+            },
+            {
+              "nombre_es": "Cheesecake",
+              "nombre_en": "Cheesecake",
+              "desc_es": "Consultar variedad de la semana.",
+              "desc_en": "Ask the barista for this week's selection.",
+              "precio": 12900,
+              "rotativo": true
+            },
+            {
+              "nombre_es": "Brownie",
+              "nombre_en": "Brownie",
+              "desc_es": "Consultar variedad de la semana.",
+              "desc_en": "Ask the barista for this week's selection.",
+              "precio": 8900,
+              "rotativo": true
+            }
+          ]
+        },
+        {
+          "titulo_es": "Clásicos Dulces",
+          "titulo_en": "Sweet Classics",
+          "items": [
+            {
+              "nombre_es": "Yogur con granola",
+              "nombre_en": "Yogurt with Granola",
+              "desc_es": "Estilo griego artesanal sin endulzar + granola artesanal, mermelada y frutas de estación. Opción vegana disponible.",
+              "desc_en": "Artisanal unsweetened Greek-style yogurt + house-made granola + jam + seasonal fruit. Vegan option available.",
+              "precio": 11900,
+              "tags": [
+                "vegano"
+              ]
+            },
+            {
+              "nombre_es": "Budines",
+              "nombre_en": "Pound Cake Slice",
+              "desc_es": "Consultar variedad de temporada.",
+              "desc_en": "Ask for the seasonal variety.",
+              "precio": 7900,
+              "rotativo": true
+            },
+            {
+              "nombre_es": "Waffle Proteico",
+              "nombre_en": "Protein Waffle",
+              "desc_es": "Waffle sin harina y sin azúcar acompañado de pasta de maní y fruta de estación.",
+              "desc_en": "Flourless & sugar-free waffle served with peanut butter and seasonal fruit.",
+              "precio": 11900,
+              "tags": [
+                "sin-azucar"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo_es": "Boxes",
+          "titulo_en": "Gift & Sharing Boxes",
+          "nota_es": "Ideales para compartir o regalar.",
+          "nota_en": "Made to share, ready to gift.",
+          "items": [
+            {
+              "nombre_es": "Cata Box",
+              "nombre_en": "Cata Box",
+              "desc_es": "1 porción de torta del día + 1 cookie + 1 alfajor + 1 chipa + 1 laminado.",
+              "desc_en": "1 slice of daily cake + 1 cookie + 1 alfajor + 1 chipa + 1 laminated pastry.",
+              "precio": 35900
+            },
+            {
+              "nombre_es": "Cookie Box",
+              "nombre_en": "Cookie Box",
+              "desc_es": "Box de 4 cookies surtidas (selección predeterminada, no se puede modificar).",
+              "desc_en": "Box of 4 assorted cookies (pre-selected set, cannot be modified).",
+              "precio": 23900
+            },
+            {
+              "nombre_es": "Alfa Box",
+              "nombre_en": "Alfa Box",
+              "desc_es": "Box de 4 alfajores surtidos (selección predeterminada, no se puede modificar).",
+              "desc_en": "Box of 4 assorted alfajores (pre-selected set, cannot be modified).",
+              "precio": 26900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salados",
+      "nombre_es": "Salados & Cocina",
+      "nombre_en": "Savory & Kitchen",
+      "subcategorias": [
+        {
+          "titulo_es": "Especiales de Cata",
+          "titulo_en": "Cata Specials",
+          "items": [
+            {
+              "nombre_es": "Cheddar Croi",
+              "nombre_en": "Cheddar Croi",
+              "desc_es": "Croissant con huevos revueltos + panceta crocante + queso cheddar.",
+              "desc_en": "Croissant filled with scrambled eggs + crispy bacon + cheddar cheese.",
+              "precio": 17900
+            },
+            {
+              "nombre_es": "Chi-taco",
+              "nombre_en": "Chi-taco",
+              "desc_es": "Taco en pan de chipa + tomate + palta + queso crema + 1 huevo a la plancha.",
+              "desc_en": "Chipa bread taco + tomato + avocado + cream cheese + sunny-side up egg.",
+              "precio": 12900
+            },
+            {
+              "nombre_es": "Tostado Cata",
+              "nombre_en": "Tostado Cata",
+              "desc_es": "Hecho en pan de chipa (Lomo y queso o Tomate y queso). Demora de 15' a 20'.",
+              "desc_en": "Made on chipa bread (Pork loin & cheese or Tomato & cheese). Preparation time: 15'–20'.",
+              "precio": 15900
+            },
+            {
+              "nombre_es": "Mbejú Relleno — Jamón y Queso",
+              "nombre_en": "Stuffed Mbejú — Ham & Cheese",
+              "desc_es": "Receta familiar en masa de fécula de mandioca. Se cocina en el momento.",
+              "desc_en": "Family recipe. Cassava starch dough, made to order.",
+              "precio": 15500
+            },
+            {
+              "nombre_es": "Mbejú Relleno — Tomate y Queso",
+              "nombre_en": "Stuffed Mbejú — Tomato & Cheese",
+              "desc_es": "Receta familiar en masa de fécula de mandioca. Se cocina en el momento.",
+              "desc_en": "Family recipe. Cassava starch dough, made to order.",
+              "precio": 14900
+            },
+            {
+              "nombre_es": "Mbejú Relleno — Jamón, Tomate & Queso",
+              "nombre_en": "Stuffed Mbejú — Ham, Tomato & Cheese",
+              "desc_es": "Receta familiar en masa de fécula de mandioca. Se cocina en el momento.",
+              "desc_en": "Family recipe. Cassava starch dough, made to order.",
+              "precio": 15900
+            },
+            {
+              "nombre_es": "Mbejú Cata",
+              "nombre_en": "Mbejú Cata",
+              "desc_es": "Receta familiar en masa de fécula de mandioca, cocinado en el momento. Base de mbejú con 1 huevo a la plancha + tomates cherries + palta.",
+              "desc_en": "Family recipe. Cassava starch base made to order with a sunny-side up egg + cherry tomatoes + avocado.",
+              "precio": 16900
+            },
+            {
+              "nombre_es": "Tomaco",
+              "nombre_en": "Tomaco",
+              "desc_es": "Tostada de masa madre + palta + tomates asados + granola de semillas + brotes de alfalfa.",
+              "desc_en": "Sourdough toast + avocado + roasted tomatoes + seed granola + alfalfa sprouts.",
+              "precio": 14900,
+              "tags": [
+                "vegano"
+              ]
+            },
+            {
+              "nombre_es": "Tostón Cata",
+              "nombre_en": "Tostón Cata",
+              "desc_es": "Tostón de masa madre con huevos revueltos en manteca y crema, palta, tomates cherries asados, brotes de alfalfa y granola de semillas.",
+              "desc_en": "Sourdough toast with eggs scrambled in butter & cream, avocado, roasted cherry tomatoes, alfalfa sprouts & seed granola.",
+              "precio": 14900
+            },
+            {
+              "nombre_es": "Avocroissant",
+              "nombre_en": "Avocroissant",
+              "desc_es": "Croissant rellena con huevo revuelto y palta.",
+              "desc_en": "Croissant filled with scrambled eggs & avocado.",
+              "precio": 14900
+            },
+            {
+              "nombre_es": "Keto Style",
+              "nombre_en": "Keto Style",
+              "desc_es": "3 huevos revueltos en manteca y crema acompañados de panceta crocante.",
+              "desc_en": "3 eggs scrambled in butter & cream served with crispy bacon.",
+              "precio": 10900,
+              "tags": [
+                "keto"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo_es": "Imperdibles",
+          "titulo_en": "House Favorites",
+          "items": [
+            {
+              "nombre_es": "Cata Chicken Club",
+              "nombre_en": "Cata Chicken Club",
+              "desc_es": "Pan de brioche tostado untado con queso crema, palta, pollo a la plancha, lechuga y tomate.",
+              "desc_en": "Toasted brioche bread spread with cream cheese + avocado + grilled chicken + fresh lettuce + tomato.",
+              "precio": 16900
+            },
+            {
+              "nombre_es": "Cata Melt",
+              "nombre_en": "Cata Melt",
+              "desc_es": "Pan de brioche tostado relleno con queso cheddar, cebolla caramelizada y 150 g de roast beef braseado.",
+              "desc_en": "Toasted brioche sandwich stuffed with cheddar cheese + caramelized onions + 150 g of braised roast beef.",
+              "precio": 16900
+            },
+            {
+              "nombre_es": "Roast Beef Sandwich",
+              "nombre_en": "Roast Beef Sandwich",
+              "desc_es": "Pan de brioche de hamburguesa relleno con queso cheddar, mermelada de panceta artesanal y 150 g de roast beef braseado.",
+              "desc_en": "Brioche burger bun filled with cheddar cheese + artisanal bacon jam + 150 g of braised roast beef.",
+              "precio": 16900
+            }
+          ]
+        },
+        {
+          "titulo_es": "Tostados en Pan de Brioche",
+          "titulo_en": "Toasted Sandwiches (Brioche Bread)",
+          "items": [
+            {
+              "nombre_es": "Jamón, queso y cebolla caramelizada",
+              "nombre_en": "Ham, Cheese & Caramelized Onion",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 11900
+            },
+            {
+              "nombre_es": "Jamón y queso",
+              "nombre_en": "Ham & Cheese",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 9900
+            },
+            {
+              "nombre_es": "Tomate y queso",
+              "nombre_en": "Tomato & Cheese",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 9200
+            },
+            {
+              "nombre_es": "Mix Grilled Cheese",
+              "nombre_en": "Mix Grilled Cheese",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 9900
+            },
+            {
+              "nombre_es": "Lomo & Cheddar",
+              "nombre_en": "Pork Loin & Cheddar",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 9900
+            },
+            {
+              "nombre_es": "Lomo, Cheddar & Huevo",
+              "nombre_en": "Pork Loin, Cheddar & Egg",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 11900
+            }
+          ]
+        },
+        {
+          "titulo_es": "Los de Siempre & Extras",
+          "titulo_en": "All-Time Favorites & Extras",
+          "items": [
+            {
+              "nombre_es": "Chipa",
+              "nombre_en": "Chipa",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 4900
+            },
+            {
+              "nombre_es": "Scon de queso",
+              "nombre_en": "Cheese Scone",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 6700
+            },
+            {
+              "nombre_es": "Medialuna con J&Q",
+              "nombre_en": "Medialuna with Ham & Cheese",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 6900
+            },
+            {
+              "nombre_es": "Croissant con J&Q",
+              "nombre_en": "Croissant with Ham & Cheese",
+              "desc_es": "",
+              "desc_en": "",
+              "precio": 7900
+            },
+            {
+              "nombre_es": "Extras a tu pedido (c/u)",
+              "nombre_en": "Extras to Add (Each)",
+              "desc_es": "Tostada · pan nube · queso · panceta · tomate · huevo.",
+              "desc_en": "Toast · cloud bread · cheese · bacon · tomato · egg.",
+              "precio": 3900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combos",
+      "nombre_es": "Combos, Brunch & Almuerzos",
+      "nombre_en": "Combos, Brunch & Lunch",
+      "subcategorias": [
+        {
+          "titulo_es": "Combos — Desayunos & Meriendas",
+          "titulo_en": "Combos — Breakfast & Tea Time",
+          "nota_es": "Solo para consumo en el salón.",
+          "nota_en": "Dine-in only.",
+          "items": [
+            {
+              "nombre_es": "Cata Morning",
+              "nombre_en": "Cata Morning",
+              "desc_es": "1 Cappuccino + 1 cookie a elección.",
+              "desc_en": "1 Cappuccino + 1 cookie of choice.",
+              "precio": 11900,
+              "nuevo": true
+            },
+            {
+              "nombre_es": "Early Bird",
+              "nombre_en": "Early Bird",
+              "desc_es": "1 Cappuccino + 2 tostadas de masa madre con queso y mermelada artesanal + 1 shot de fruta.",
+              "desc_en": "1 Cappuccino + 2 sourdough toasts with cream cheese & artisanal jam + 1 fruit cup.",
+              "precio": 13900
+            },
+            {
+              "nombre_es": "Tostado",
+              "nombre_en": "Tostado",
+              "desc_es": "1 Cappuccino + 1 tostado de jamón y queso en pan de brioche.",
+              "desc_en": "1 Cappuccino + toasted ham & cheese sandwich on brioche bread.",
+              "precio": 15900
+            },
+            {
+              "nombre_es": "Vegan",
+              "nombre_en": "Vegan",
+              "desc_es": "1 Cappuccino + 1 Tomaco.",
+              "desc_en": "1 Cappuccino + 1 Tomaco.",
+              "precio": 18500,
+              "tags": [
+                "vegano"
+              ]
+            },
+            {
+              "nombre_es": "Energy",
+              "nombre_en": "Energy",
+              "desc_es": "1 Flat White + Keto Style + palta + tomates asados + tostada de pan de masa madre.",
+              "desc_en": "1 Flat White + Keto Style + avocado + roasted tomatoes + sourdough toast.",
+              "precio": 21900
+            },
+            {
+              "nombre_es": "Desayuno Mbarete",
+              "nombre_en": "Desayuno Mbarete",
+              "desc_es": "1 Flat White o Americano + 1 Mbejú con 1 huevo a la plancha, palta y tomates cherries.",
+              "desc_en": "1 Flat White or Long Black + 1 Mbejú with a griddled egg, avocado & cherry tomatoes.",
+              "precio": 21900
+            },
+            {
+              "nombre_es": "Power Up",
+              "nombre_en": "Power Up",
+              "desc_es": "1 Flat White + 1 Tostón Cata.",
+              "desc_en": "1 Flat White + 1 Tostón Cata.",
+              "precio": 20900
+            }
+          ]
+        },
+        {
+          "titulo_es": "Brunch",
+          "titulo_en": "Brunch",
+          "nota_es": "Disponible para salón y Take Away.",
+          "nota_en": "Available for dine-in & take away.",
+          "items": [
+            {
+              "nombre_es": "Croissant Love",
+              "nombre_en": "Croissant Love",
+              "desc_es": "1 infusión clásica a elección + 1 Avocroissant o Cheddar Croi + 1 shot de yogur con frutas de estación.",
+              "desc_en": "1 hot drink of choice + 1 Avocroissant or Cheddar Croi + 1 yogurt shot with seasonal fruit.",
+              "precio": 24900
+            },
+            {
+              "nombre_es": "Brunch Cata (para compartir)",
+              "nombre_en": "Cata Brunch (to share)",
+              "desc_es": "2 infusiones clásicas a elección + 1 Tostado Cata o tostado en pan de brioche + 2 medialunas + 1 porción de torta del día.",
+              "desc_en": "2 classic hot drinks of choice + 1 Tostado Cata or brioche toasted sandwich + 2 medialunas + 1 slice of weekly cake of choice.",
+              "precio": 43900
+            }
+          ]
+        },
+        {
+          "titulo_es": "Almuerzos",
+          "titulo_en": "Lunch",
+          "nota_es": "Incluye bebida: Línea Pepsi, Limonada Cata o agua. Disponible para salón y Take Away.",
+          "nota_en": "Includes a drink: Pepsi line, Cata's lemonade, or water. Available for dine-in & take away.",
+          "items": [
+            {
+              "nombre_es": "Roast Beef o Cata Melt",
+              "nombre_en": "Roast Beef or Cata Melt",
+              "desc_es": "Elegí alguno de nuestros sándwiches insignia. Acompañado de papas rústicas.",
+              "desc_en": "Choose one of our signature sandwiches, served with rustic fries.",
+              "precio": 22900
+            },
+            {
+              "nombre_es": "Green",
+              "nombre_en": "Green",
+              "desc_es": "Tomaco acompañado de papas rústicas.",
+              "desc_en": "Tomaco served with rustic fries.",
+              "precio": 19900,
+              "tags": [
+                "vegano"
+              ]
+            },
+            {
+              "nombre_es": "Chipa Salad",
+              "nombre_en": "Chipa Salad",
+              "desc_es": "Waffle de chipa + lechuga + tomates cherries + palta + queso rallado + mayo de pistacho.",
+              "desc_en": "Chipa waffle + lettuce + cherry tomatoes + avocado + grated cheese + pistachio mayo.",
+              "precio": 19900
+            },
+            {
+              "nombre_es": "Chipa Salad con Pollo",
+              "nombre_en": "Chipa Salad with Chicken",
+              "desc_es": "Waffle de chipa + pollo a la plancha + lechuga + tomates cherries + palta + queso rallado + mayo de pistacho.",
+              "desc_en": "Chipa waffle + grilled chicken + lettuce + cherry tomatoes + avocado + grated cheese + pistachio mayo.",
+              "precio": 22900
+            },
+            {
+              "nombre_es": "Cata Chicken",
+              "nombre_en": "Cata Chicken",
+              "desc_es": "Sándwich Cata Chicken Club acompañado de papas rústicas.",
+              "desc_en": "Cata Chicken Club sandwich served with rustic fries.",
+              "precio": 20900
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

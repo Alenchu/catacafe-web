@@ -1,0 +1,64 @@
+{
+  "marca": "Cata Café by Miuriel",
+  "dominio": "https://catacafebymiuriel.com.ar",
+  "direccion": {
+    "calle": "México 1325",
+    "barrio": "Monserrat",
+    "ciudad": "Ciudad Autónoma de Buenos Aires",
+    "cp": "C1097ABA",
+    "pais": "Argentina"
+  },
+  "contacto": {
+    "telefonoVisible": "+54 11 7535-7494",
+    "whatsappNumero": "541175357494",
+    "instagramUsuario": "@catacafebakery",
+    "instagramUrl": "https://www.instagram.com/catacafebakery/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cata+Caf%C3%A9+by+Miuriel+M%C3%A9xico+1325+Buenos+Aires",
+    "googleReviewUrl": "https://g.page/r/Cf0IkTyyYa1EEBE/review"
+  },
+  "horarios": [
+    {
+      "dias_es": "Lunes",
+      "dias_en": "Monday",
+      "horas": "9:00 – 19:00"
+    },
+    {
+      "dias_es": "Martes a viernes",
+      "dias_en": "Tuesday – Friday",
+      "horas": "7:30 – 19:00"
+    },
+    {
+      "dias_es": "Sábados",
+      "dias_en": "Saturday",
+      "horas": "9:00 – 18:30"
+    },
+    {
+      "dias_es": "Domingos",
+      "dias_en": "Sunday",
+      "horas": "9:00 – 13:30"
+    }
+  ],
+  "feriados": {
+    "es": "Habitualmente de 9:00 a 14:00. Confirmá siempre los horarios especiales en nuestras historias de Instagram.",
+    "en": "Usually 9:00 AM – 2:00 PM. Please always confirm special holiday hours on our Instagram Stories."
+  },
+  "wifi": {
+    "horasLibres": 1,
+    "horasExtendidas": 4,
+    "consumoMinimo4h": 13500
+  },
+  "beneficioFacultades": {
+    "activo": true,
+    "descuentoPorcentaje": 10,
+    "es": "10 % de descuento en efectivo para comunidad universitaria de facultades de la zona presentando credencial.",
+    "en": "10% off in cash for local university students and faculty with valid ID."
+  },
+  "delivery": {
+    "radioCuadras": 5
+  },
+  "avisoEspecial": {
+    "activo": false,
+    "es": "",
+    "en": ""
+  }
+}
