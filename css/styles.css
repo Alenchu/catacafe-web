@@ -243,7 +243,7 @@ button {
 .nav-desktop {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 24px;
 }
 
 .nav-desktop a {
@@ -385,15 +385,15 @@ button {
 .hero-grid {
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
-  min-height: calc(100vh - var(--header-h));
-  max-height: 820px;
+  align-items: stretch;
+  min-height: min(640px, calc(100vh - var(--header-h)));
 }
 
 .hero-copy {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 64px 56px 64px max(24px, calc((100vw - var(--container)) / 2 + 24px));
+  padding: 52px 56px 52px max(24px, calc((100vw - var(--container)) / 2 + 24px));
 }
 
 .hero-title {
@@ -442,13 +442,16 @@ button {
   position: relative;
   overflow: hidden;
   background-color: var(--beige);
+  min-height: 460px;
 }
 
 .hero-media img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 55%;
+  object-position: center 44%;
 }
 
 .hero-caption {
@@ -920,6 +923,97 @@ button {
   margin-top: 14px;
 }
 
+/* ---------- Coffee Tastings Dedicated Page (/catas & /en/tastings) ---------- */
+.tastings-hero {
+  padding: 72px 0 88px;
+}
+
+.tastings-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.tastings-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.coming-soon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background-color: var(--navy);
+  color: var(--ivory);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.tastings-copy p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.74;
+  color: var(--muted);
+  max-width: 520px;
+}
+
+.tastings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.tastings-back {
+  margin-top: 8px;
+}
+
+.tastings-media {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background-color: var(--beige);
+  aspect-ratio: 4 / 5;
+  max-height: 620px;
+  width: 100%;
+}
+
+.tastings-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+}
+
+.tastings-caption {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  background: rgba(0, 39, 68, 0.84);
+  backdrop-filter: blur(8px);
+  color: var(--ivory);
+  padding: 13px 18px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.8rem;
+}
+
+.tastings-caption span {
+  opacity: 0.86;
+}
+
 /* ---------- FAQ Accordion ---------- */
 .faq-wrap {
   max-width: 820px;
@@ -1271,17 +1365,24 @@ button {
   border-bottom: 1px solid var(--line-dark);
 }
 
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
 .footer-logo {
   height: 92px;
   width: auto;
-  margin-bottom: 18px;
+  margin: 0 auto 18px;
 }
 
 .footer-tagline {
   font-size: 0.88rem;
   color: rgba(248, 245, 238, 0.72);
   max-width: 280px;
-  margin: 0;
+  margin: 0 auto;
 }
 
 .footer-col h4 {
@@ -1334,8 +1435,9 @@ button {
     padding: 52px 24px 44px;
   }
   .hero-media {
-    aspect-ratio: 4 / 5;
-    max-height: 540px;
+    aspect-ratio: 4 / 3;
+    min-height: 320px;
+    max-height: 460px;
   }
   .pillars-grid,
   .editorial-strip,
@@ -1344,9 +1446,16 @@ button {
   }
   .story-grid,
   .visit-grid,
-  .menu-footer-cta {
+  .menu-footer-cta,
+  .tastings-grid {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+  .tastings-hero {
+    padding: 48px 0 64px;
+  }
+  .tastings-media {
+    max-height: 520px;
   }
   .menu-footer-actions {
     justify-content: flex-start;

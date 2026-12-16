@@ -18,24 +18,19 @@
   },
   "horarios": [
     {
-      "dias_es": "Lunes",
-      "dias_en": "Monday",
-      "horas": "9:00 – 19:00"
-    },
-    {
-      "dias_es": "Martes a viernes",
-      "dias_en": "Tuesday – Friday",
+      "dias_es": "Lunes a viernes",
+      "dias_en": "Monday – Friday",
       "horas": "7:30 – 19:00"
     },
     {
       "dias_es": "Sábados",
       "dias_en": "Saturday",
-      "horas": "9:00 – 18:30"
+      "horas": "9:00 – 19:00"
     },
     {
       "dias_es": "Domingos",
       "dias_en": "Sunday",
-      "horas": "9:00 – 13:30"
+      "horas": "9:00 – 14:00"
     }
   ],
   "feriados": {
