@@ -466,9 +466,10 @@ button {
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  text-align: center;
   gap: 12px;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
 }
 
 .hero-caption span {
