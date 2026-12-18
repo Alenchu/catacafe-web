@@ -25,7 +25,7 @@
   --radius-md: 10px;
   --radius-lg: 16px;
   --container: 1180px;
-  --header-h: 74px;
+  --header-h: 82px;
   --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -217,15 +217,19 @@ button {
   background-color: var(--navy);
   color: var(--ivory);
   border-bottom: 1px solid var(--line-dark);
-  height: var(--header-h);
+  min-height: var(--header-h);
+  display: flex;
+  align-items: center;
 }
 
 .header-inner {
-  height: 100%;
+  width: 100%;
+  padding-top: 10px;
+  padding-bottom: 10px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 18px;
 }
 
 .brand-link {
@@ -235,23 +239,34 @@ button {
 }
 
 .brand-logo {
-  height: 36px;
+  height: 38px;
   width: auto;
   object-fit: contain;
 }
 
 .nav-desktop {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 18px;
+  justify-content: center;
+  gap: 4px;
+  flex: 1 1 auto;
+}
+
+.nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 22px;
 }
 
 .nav-desktop a {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 400;
-  color: rgba(248, 245, 238, 0.86);
+  color: rgba(248, 245, 238, 0.88);
   position: relative;
-  padding: 6px 0;
+  padding: 3px 0;
   white-space: nowrap;
   transition: color var(--transition);
 }
@@ -1095,8 +1110,8 @@ button {
   padding-top: 44px;
   border-top: 1px solid var(--line);
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
 
 /* ---------- FAQ Accordion ---------- */
@@ -1510,13 +1525,18 @@ button {
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1080px) {
-  .nav-desktop,
+@media (max-width: 1040px) {
   .header-wa-desktop {
     display: none;
   }
-  .menu-toggle {
-    display: inline-flex;
+  .nav-row {
+    gap: 4px 16px;
+  }
+  .nav-desktop a {
+    font-size: 0.79rem;
+  }
+  .catering-strip {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -1536,7 +1556,6 @@ button {
   }
   .pillars-grid,
   .editorial-strip,
-  .catering-strip,
   .menu-notices {
     grid-template-columns: 1fr;
   }
@@ -1562,12 +1581,41 @@ button {
 }
 
 @media (max-width: 780px) {
-  .nav-desktop,
-  .header-wa-desktop {
-    display: none;
+  .site-header {
+    position: relative;
+    min-height: auto;
   }
-  .menu-toggle {
-    display: inline-flex;
+  .menu-sticky-bar {
+    top: 0;
+  }
+  .header-inner {
+    flex-wrap: wrap;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 10px 14px;
+  }
+  .brand-link {
+    order: 1;
+  }
+  .header-actions {
+    order: 2;
+  }
+  .nav-desktop {
+    order: 3;
+    flex-basis: 100%;
+    padding-top: 10px;
+    border-top: 1px solid var(--line-dark);
+    gap: 6px;
+  }
+  .nav-row {
+    gap: 4px 14px;
+  }
+  .nav-desktop a {
+    font-size: 0.78rem;
+  }
+  .menu-toggle,
+  .nav-mobile {
+    display: none !important;
   }
   .section {
     padding: 68px 0;
@@ -1586,6 +1634,12 @@ button {
   }
   .brand-logo {
     height: 31px;
+  }
+}
+
+@media (max-width: 520px) {
+  .catering-strip {
+    grid-template-columns: 1fr;
   }
 }
 
