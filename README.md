@@ -8,10 +8,14 @@ Sitio estático bilingüe de alto rendimiento preparado para **GitHub + Netlify*
 catacafe-web/
 ├── index.html                  # Portada Español (/)
 ├── carta/index.html            # Carta Digital Español (/carta/) -> ideal para QR de mesas
+├── catering/index.html         # Catering y eventos a cargo de Miuriel (/catering/)
 ├── catas/index.html            # Catas de café — Próximamente 2027 (/catas/)
+├── membresia/index.html        # Membresía — Próximamente 2027 (/membresia/)
 ├── en/index.html               # Portada Inglés (/en/)
 ├── en/menu/index.html          # Carta Digital Inglés (/en/menu/) -> ideal para QR en inglés
+├── en/catering/index.html      # Catering & Events led by Miuriel (/en/catering/)
 ├── en/tastings/index.html      # Coffee Tastings — Coming Soon 2027 (/en/tastings/)
+├── en/membership/index.html    # Membership — Coming Soon 2027 (/en/membership/)
 ├── 404.html                    # Página de error bilingüe
 ├── data/
 │   ├── menu.json               # ÚNICO archivo de carta y precios (ES + EN) + interruptor mostrarPrecios

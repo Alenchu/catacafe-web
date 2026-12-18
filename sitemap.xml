@@ -18,12 +18,28 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://catacafebymiuriel.com.ar/catering/</loc>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://catacafebymiuriel.com.ar/catering/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catacafebymiuriel.com.ar/en/catering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catacafebymiuriel.com.ar/catering/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://catacafebymiuriel.com.ar/catas/</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://catacafebymiuriel.com.ar/catas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://catacafebymiuriel.com.ar/en/tastings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://catacafebymiuriel.com.ar/catas/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://catacafebymiuriel.com.ar/membresia/</loc>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://catacafebymiuriel.com.ar/membresia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catacafebymiuriel.com.ar/en/membership/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catacafebymiuriel.com.ar/membresia/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://catacafebymiuriel.com.ar/en/</loc>
@@ -42,11 +58,27 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://catacafebymiuriel.com.ar/en/catering/</loc>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://catacafebymiuriel.com.ar/catering/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catacafebymiuriel.com.ar/en/catering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catacafebymiuriel.com.ar/catering/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://catacafebymiuriel.com.ar/en/tastings/</loc>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://catacafebymiuriel.com.ar/catas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://catacafebymiuriel.com.ar/en/tastings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://catacafebymiuriel.com.ar/catas/"/>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://catacafebymiuriel.com.ar/en/membership/</loc>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://catacafebymiuriel.com.ar/membresia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://catacafebymiuriel.com.ar/en/membership/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://catacafebymiuriel.com.ar/membresia/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
